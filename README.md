@@ -58,8 +58,8 @@ GPT‑5.6 is configured in the production receipt-extraction backend as the stru
 
 | Field | Value |
 |---|---|
-| Public repository | `REPLACE_WITH_REPOSITORY_URL` |
-| Public Android test build | `REPLACE_WITH_APK_RELEASE_URL` |
+| Public repository | [github.com/sqrl13/ant-purchase-intelligence](https://github.com/sqrl13/ant-purchase-intelligence) |
+| Public Android test build | [Download ANT Build Week Demo v1.0.0](https://github.com/sqrl13/ant-purchase-intelligence/releases/download/v1.0.0/ANT-hackathon-demo.apk) |
 | Public YouTube demo (< 3 minutes, English audio) | `REPLACE_WITH_VIDEO_URL` |
 | Codex `/feedback` Session ID | `REPLACE_WITH_REAL_SESSION_ID` |
 | Codex model shown by the qualifying thread | `REPLACE_WITH_VERIFIED_GPT_5_6_EVIDENCE` |
