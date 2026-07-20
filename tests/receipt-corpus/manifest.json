@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "privacy": "Only synthetic fixtures are committed. Real receipts must be consented, redacted, access-controlled and never committed to Git.",
+  "cases": [
+    {"id":"es-supermarket-clear","locale":"es-ES","kind":"supermarket","expected":"expected/es-supermarket-clear.json"},
+    {"id":"en-restaurant","locale":"en-GB","kind":"restaurant","expected":"expected/en-restaurant.json"},
+    {"id":"fr-pharmacy","locale":"fr-FR","kind":"pharmacy","expected":"expected/fr-pharmacy.json"},
+    {"id":"de-discounts","locale":"de-DE","kind":"discount-heavy","expected":"expected/de-discounts.json"},
+    {"id":"pt-weighted","locale":"pt-PT","kind":"quantity-by-weight","expected":"expected/pt-weighted.json"},
+    {"id":"it-fuel","locale":"it-IT","kind":"fuel","expected":"expected/it-fuel.json"},
+    {"id":"nl-digital","locale":"nl-NL","kind":"digital-order","expected":"expected/nl-digital.json"},
+    {"id":"es-blurred","locale":"es-ES","kind":"blurred","expected":"expected/es-blurred.json"},
+    {"id":"es-cropped","locale":"es-ES","kind":"cropped","expected":"expected/es-cropped.json"},
+    {"id":"es-refund","locale":"es-ES","kind":"refund","expected":"expected/es-refund.json"},
+    {"id":"es-duplicate","locale":"es-ES","kind":"duplicate","expected":"expected/es-duplicate.json"},
+    {"id":"es-long-multipage","locale":"es-ES","kind":"long-multi-image","expected":"expected/es-long-multipage.json"},
+    {"id":"es-digital-pdf","locale":"es-ES","kind":"digital-pdf","expected":"expected/es-digital-pdf.json"},
+    {"id":"adversarial-prompt","locale":"es-ES","kind":"prompt-injection-text","expected":"expected/adversarial-prompt.json"}
+  ]
+}

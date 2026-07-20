@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ANT</string>
+    <string name="camera_permission_reason">Camera access is used only when you choose to photograph a receipt.</string>
+</resources>
